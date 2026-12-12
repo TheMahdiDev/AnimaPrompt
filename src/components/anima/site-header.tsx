@@ -64,7 +64,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Button render={<a href="https://github.com/AnimaPrompt" target="_blank" rel="noreferrer" />} nativeButton={false} variant="outline" size="sm" className="hidden gap-2 sm:inline-flex">
+          <Button render={<a href="https://github.com/TheMahdiDev/AnimaPrompt" target="_blank" rel="noreferrer" />} nativeButton={false} variant="outline" size="sm" className="hidden gap-2 sm:inline-flex">
             <GithubIcon className="size-4" />
             گیت‌هاب پروژه
           </Button>

@@ -9,7 +9,7 @@
 
 **لینک‌های پروژه:**
 - [AnimaPrompt.vercel.app](https://AnimaPrompt.vercel.app)
-- [github.com/AnimaPrompt](https://github.com/AnimaPrompt)
+- [github.com/TheMahdiDev/AnimaPrompt](https://github.com/TheMahdiDev/AnimaPrompt)
 
 ---
 

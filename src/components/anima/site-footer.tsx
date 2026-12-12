@@ -42,11 +42,11 @@ export function SiteFooter() {
               </a>
               <a
                 className="rounded-lg border border-border/70 px-3 py-1.5 hover:text-foreground"
-                href="https://github.com/AnimaPrompt"
+                href="https://github.com/TheMahdiDev/AnimaPrompt"
                 target="_blank"
                 rel="noreferrer"
               >
-                github.com/AnimaPrompt
+                github.com/TheMahdiDev/AnimaPrompt
               </a>
             </div>
           </div>
